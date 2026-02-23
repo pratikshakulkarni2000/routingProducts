@@ -1,0 +1,31 @@
+<div class="row">
+    <div class="col-md-12 my-4 text-right">
+        <button routerLink="addProduct" mat-raised-button color="accent">Add Product</button>
+    </div>
+</div>
+
+
+<div class="row">
+    <div class="col-md-4 my-3">
+        <h4 class="hColor m-0 text-center p-2">Product Lists</h4>
+        <ul class="list-group">
+            <li 
+            [routerLink]="product.pid"
+            *ngFor="let product of productsArr; trackBy : trackById"
+            class="list-group-item color">
+                <strong class="mr-2">{{product.pname}}</strong> 
+                <small 
+                class="badge" [ngClass]="{
+                    'badge-primary' : product.pstatus === 'In-Progress',
+                    'badge-warning' : product.pstatus === 'Dispatched',
+                    'badge-success' : product.pstatus === 'Delivered'
+                }"
+                >{{product.pstatus}}</small>
+            </li>
+        </ul>
+    </div>
+    <div class="col-md-8"></div>
+</div>
+
+
+<!-- [routerLink]="['/products',product.pid]"   >>>>>   absolute path -->

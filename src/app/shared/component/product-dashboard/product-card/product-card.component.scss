@@ -1,0 +1,110 @@
+/* Center Card Better */
+.col-md-6.offset-md-3 {
+  margin-top: 40px;
+}
+
+/* Main Card */
+.card {
+  border: none;
+  border-radius: 16px;
+  background: #ffffff;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+  overflow: hidden;
+  transition: all 0.3s ease;
+}
+
+/* Hover Lift */
+.card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 16px 40px rgba(0, 0, 0, 0.12);
+}
+
+/* Card Body */
+.card-body {
+  padding: 30px 25px;
+  background: linear-gradient(135deg, #f8fafc, #eef2ff);
+  text-align: center;
+}
+
+/* Product Text */
+.card-body p {
+  font-size: 17px;
+  font-weight: 500;
+  color: #1f2937;
+  line-height: 1.6;
+}
+
+/* Highlight Product Name */
+.card-body p::first-letter {
+  text-transform: uppercase;
+}
+
+/* Footer */
+.card-footer {
+  background: #ffffff;
+  border-top: none;
+  padding: 18px 22px;
+}
+
+/* Buttons Base */
+.card-footer button {
+  border-radius: 10px;
+  padding: 8px 20px;
+  font-weight: 600;
+  letter-spacing: 0.3px;
+  transition: all 0.25s ease;
+}
+
+/* Edit Button */
+button[color="primary"] {
+  background: linear-gradient(135deg, #3b82f6, #2563eb);
+  color: #fff !important;
+  box-shadow: 0 5px 14px rgba(37, 99, 235, 0.3);
+}
+
+button[color="primary"]:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 20px rgba(37, 99, 235, 0.45);
+}
+
+/* Delete Button */
+button[color="warn"] {
+  background: linear-gradient(135deg, #ef4444, #dc2626);
+  color: #fff !important;
+  box-shadow: 0 5px 14px rgba(220, 38, 38, 0.3);
+}
+
+button[color="warn"]:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 20px rgba(220, 38, 38, 0.45);
+}
+
+/* No Object Alert */
+.alert-success {
+  max-width: 500px;
+  margin: 60px auto;
+  text-align: center;
+  border: none;
+  border-radius: 12px;
+  background: linear-gradient(135deg, #22c55e, #16a34a);
+  color: white;
+  font-weight: 600;
+  padding: 16px;
+  box-shadow: 0 6px 18px rgba(22, 163, 74, 0.3);
+}
+
+/* Mobile Responsive */
+@media (max-width: 768px) {
+  .card-body {
+    padding: 22px 18px;
+  }
+
+  .card-footer {
+    flex-direction: column;
+    gap: 12px;
+  }
+
+  .card-footer button {
+    width: 100%;
+  }
+}

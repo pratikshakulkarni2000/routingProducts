@@ -1,0 +1,78 @@
+/* Dialog Container */
+:host ::ng-deep .mat-dialog-container {
+  border-radius: 18px !important;
+  padding: 28px 26px !important;
+  background: #ffffff;
+  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.25);
+  animation: dialogFadeIn 0.35s ease;
+}
+
+/* Message Text */
+p {
+  font-size: 16px;
+  font-weight: 500;
+  color: #1f2937;
+  text-align: center;
+  margin-bottom: 25px;
+  line-height: 1.6;
+}
+
+/* Fallback Text */
+ng-template {
+  font-size: 16px;
+}
+
+/* Button Container */
+div {
+  display: flex;
+  justify-content: center;
+  gap: 18px;
+  margin-top: 10px;
+}
+
+/* Base Button */
+button[mat-raised-button] {
+  min-width: 110px;
+  height: 42px;
+  border-radius: 10px;
+  font-weight: 600;
+  letter-spacing: 0.3px;
+  transition: all 0.25s ease;
+}
+
+/* YES Button */
+button[color="primary"] {
+  background: linear-gradient(135deg, #4f46e5, #6366f1);
+  color: #fff !important;
+  box-shadow: 0 5px 14px rgba(79, 70, 229, 0.35);
+}
+
+button[color="primary"]:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 22px rgba(79, 70, 229, 0.5);
+}
+
+/* NO Button */
+button[color="warn"] {
+  background: linear-gradient(135deg, #ef4444, #dc2626);
+  color: #fff !important;
+  box-shadow: 0 5px 14px rgba(220, 38, 38, 0.35);
+}
+
+button[color="warn"]:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 22px rgba(220, 38, 38, 0.5);
+}
+
+/* Dialog Animation */
+@keyframes dialogFadeIn {
+  from {
+    opacity: 0;
+    transform: scale(0.9);
+  }
+
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}

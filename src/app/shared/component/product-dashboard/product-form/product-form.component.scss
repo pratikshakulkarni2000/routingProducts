@@ -1,0 +1,109 @@
+/* Center Form Card */
+.col-md-6.offset-md-3 {
+  margin-top: 40px;
+}
+
+/* Page Heading */
+h3.text-primary {
+  text-align: center;
+  margin-bottom: 25px;
+  font-weight: 700;
+  letter-spacing: 0.4px;
+  color: #4f46e5 !important;
+}
+
+/* Angular Material Card */
+mat-card {
+  border-radius: 18px;
+  border: none;
+  background: #ffffff;
+  box-shadow: 0 12px 35px rgba(0, 0, 0, 0.08);
+  padding: 10px;
+  transition: all 0.3s ease;
+}
+
+/* Card Hover */
+mat-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 18px 45px rgba(0, 0, 0, 0.12);
+}
+
+/* Card Content */
+mat-card-content {
+  padding: 25px 28px !important;
+}
+
+/* Form Group */
+.form-group {
+  margin-bottom: 22px;
+}
+
+/* Labels */
+.form-group label {
+  font-size: 14px;
+  font-weight: 600;
+  color: #374151;
+  margin-bottom: 6px;
+  display: inline-block;
+}
+
+/* Inputs & Select */
+.form-control {
+  height: 46px;
+  border-radius: 10px;
+  border: 1px solid #d1d5db;
+  padding: 10px 14px;
+  font-size: 14px;
+  background: #f9fafb;
+  transition: all 0.25s ease;
+}
+
+/* Focus Effect */
+.form-control:focus {
+  background: #ffffff;
+  border-color: #6366f1;
+  box-shadow: 0 0 0 3px rgba(99, 102, 241, 0.2);
+  outline: none;
+}
+
+/* Select Arrow Fix */
+select.form-control {
+  cursor: pointer;
+}
+
+/* Submit Buttons */
+button[mat-raised-button] {
+  margin-top: 10px;
+  height: 46px;
+  border-radius: 12px;
+  font-weight: 600;
+  letter-spacing: 0.4px;
+  background: linear-gradient(135deg, #4f46e5, #6366f1);
+  color: #fff !important;
+  box-shadow: 0 6px 18px rgba(79, 70, 229, 0.3);
+  transition: all 0.25s ease;
+}
+
+/* Button Hover */
+button[mat-raised-button]:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 25px rgba(79, 70, 229, 0.45);
+}
+
+/* Disabled Button */
+button[disabled] {
+  background: #c7d2fe !important;
+  box-shadow: none !important;
+  cursor: not-allowed;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  mat-card-content {
+    padding: 20px 18px !important;
+  }
+
+  h3.text-primary {
+    font-size: 20px;
+  }
+}

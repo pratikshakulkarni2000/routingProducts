@@ -1,1 +1,54 @@
 /* You can add global styles to this file, and also import other style files */
+
+html, body { height: 100%; }
+body { margin: 0; font-family: Roboto, "Helvetica Neue", sans-serif; }
+/* Cool Snackbar */
+.cool-snackbar {
+  background: linear-gradient(135deg, #4f46e5, #6366f1) !important;
+  color: #ffffff !important;
+
+  border-radius: 14px !important;
+  padding: 14px 24px !important;
+
+  font-size: 14px;
+  font-weight: 600;
+  letter-spacing: 0.3px;
+
+  box-shadow: 0 12px 30px rgba(79, 70, 229, 0.4);
+
+  display: flex;
+  align-items: center;
+  gap: 12px;
+
+  animation: snackSlideUp 0.4s ease;
+}
+
+/* Text */
+.cool-snackbar .mat-simple-snackbar {
+  font-family: "Inter", "Segoe UI", sans-serif;
+}
+
+/* Close Button */
+.cool-snackbar .mat-simple-snackbar-action {
+  color: #e0e7ff !important;
+  font-weight: 700;
+  transition: 0.2s ease;
+}
+
+.cool-snackbar .mat-simple-snackbar-action:hover {
+  color: #ffffff !important;
+  transform: scale(1.1);
+}
+
+/* Animation */
+@keyframes snackSlideUp {
+  from {
+    transform: translateY(25px);
+    opacity: 0;
+  }
+
+  to {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
