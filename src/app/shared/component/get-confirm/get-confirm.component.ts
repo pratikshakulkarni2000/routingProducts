@@ -13,7 +13,9 @@ export class GetConfirmComponent implements OnInit {
   constructor(
     private _matRef : MatDialogRef<GetConfirmComponent>,
     @Inject(MAT_DIALOG_DATA) msg : string
-  ) { }
+  ) { 
+    this.getMsg = msg
+  }
 
   ngOnInit(): void {
   }
