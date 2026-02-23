@@ -10,6 +10,11 @@ const routes: Routes = [
     component : ProductDashboardComponent
   },
   {
+    path : '',
+    redirectTo : 'products',
+    pathMatch : 'full'
+  },
+  {
     path : 'products/addProduct',
     component : ProductFormComponent
   }, 
