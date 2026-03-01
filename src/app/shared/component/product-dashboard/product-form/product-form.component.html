@@ -3,6 +3,9 @@
 <div class="row">
     <div class="col-md-6 offset-md-3 my-3">
         <h3 class="text-primary"><strong>{{isInEditMode ? 'Update Product' :  'Add Product'}}</strong></h3>
+        <p class="alert alert-info" *ngIf="isProductCanReturn">
+            This product can not be returned !
+        </p>
         <mat-card>
     <mat-card-content>
         <form [formGroup]="productForm" (ngSubmit)="onProdAdd()">
@@ -15,7 +18,7 @@
 
             <div class="form-group">
                 <label for="pstatus">Product Status</label>
-                <select class="form-control">
+                <select formControlName="pstatus" class="form-control">
                     <option ngValue="In-Progress">In-Progress</option>
                     <option ngValue="Dispatched">Dispatched</option>
                     <option ngValue="Delivered">Delivered</option>

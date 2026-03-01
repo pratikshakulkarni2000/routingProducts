@@ -16,6 +16,7 @@ export class ProductFormComponent implements OnInit {
 
   isInEditMode : boolean = false
   productId !: string
+  isProductCanReturn  : boolean = false
   
   constructor(
     private _routes : ActivatedRoute,
@@ -37,6 +38,11 @@ export class ProductFormComponent implements OnInit {
           .subscribe({
             next :  data => {
               this.productForm.patchValue(data)
+              let canReturn = this._routes.snapshot.queryParams['cr']
+             if(canReturn == 0){
+              this.productForm.disable()
+              this.isProductCanReturn = true
+             }
             },
             error : err => {
               console.log(err)

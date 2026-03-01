@@ -10,7 +10,8 @@
         <h4 class="hColor m-0 text-center p-2">Product Lists</h4>
         <ul class="list-group">
             <li 
-            [routerLink]="product.pid"
+            (click)="navigateToProduct(product)"
+
             *ngFor="let product of productsArr; trackBy : trackById"
             class="list-group-item color">
                 <strong class="mr-2">{{product.pname}}</strong> 

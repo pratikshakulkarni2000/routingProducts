@@ -39,19 +39,18 @@ export class ProductCardComponent implements OnInit {
     //     })
     // })
 
-    this.productId =  this._routes.snapshot.params['productId']
+   this.productId =  this._routes.snapshot.params['productId']
    console.log(this.productId);
    
-
-   this._productService.fetchProductById(this.productId)
-      .subscribe({
-        next : data => {
-          this.productObj = data
-        },
-        error : err => {
-          console.log(err)
-        }
-      })
+  this._productService.fetchProductById(this.productId)
+    .subscribe({
+      next : data => {
+        this.productObj = data
+      },
+      error : err => {
+        console.log(err)
+      }
+    })
   }
 
 
@@ -73,13 +72,14 @@ export class ProductCardComponent implements OnInit {
         this._router.navigate(['products'])
       }
     })
-    
-
   }
 
 
-
-
-  
+  redirectForEdit(){
+    this._router.navigate(['edit'], {
+      relativeTo : this._routes,
+      queryParamsHandling : "preserve"
+    })
+  }
 
 }

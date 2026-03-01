@@ -1,6 +1,7 @@
 import { Component, OnInit } from '@angular/core';
 import { Iproduct } from '../../models/products';
 import { ProductsService } from '../../service/products.service';
+import { ActivatedRoute, Router } from '@angular/router';
 
 @Component({
   selector: 'app-product-dashboard',
@@ -12,7 +13,9 @@ export class ProductDashboardComponent implements OnInit {
   productsArr : Array<Iproduct> = []
 
   constructor(
-    private _prodService : ProductsService
+    private _prodService : ProductsService,
+    private _router : Router,
+    private _routes : ActivatedRoute
   ) { }
 
   ngOnInit(): void {
@@ -32,6 +35,17 @@ export class ProductDashboardComponent implements OnInit {
       },
       error : err => {
         console.log(err);        
+      }
+    })
+  }
+
+
+  navigateToProduct(product : Iproduct){
+    this._router.navigate([product.pid],{
+      relativeTo : this._routes,
+
+      queryParams : {
+        cr : product.canReturn
       }
     })
   }
